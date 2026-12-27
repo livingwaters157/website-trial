@@ -1,1 +1,8 @@
-solasociety.org
+{
+    "owner": {
+        "username": "livingwaters157"
+    },
+    "records": {
+        "CNAME": "livingwaters157"
+    }
+}
